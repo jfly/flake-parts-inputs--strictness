@@ -1,5 +1,8 @@
 # Surprising strictness with `inputs'` from flake-parts
 
+This repo is a minimal reproducer for upstream issue:
+<https://github.com/hercules-ci/flake-parts/issues/348>.
+
 This demonstrates that using `inputs'` triggers more evaluation than the
 corresponding `inputs.[...].${system}` expression.
 
